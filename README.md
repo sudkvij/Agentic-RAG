@@ -1,4 +1,4 @@
-# Hands-on lab: Agentic RAG over financial documents with LlamaIndex
+#  Agentic RAG over financial documents with LlamaIndex
 
 Companion code for the chapter **Building Agentic RAG Systems in Finance**.
 
